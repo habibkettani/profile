@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #cb9b68;
+  text-align: center;
+  margin: 0;
+  padding: 40px 0;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("images/morocco.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.5;          /* very subtle */
+  filter: blur(10px);    /* soft blur */
+  z-index: -1;
+}
+
+/* Center the content */
+.container {
+  width: 700px;
+  margin: 0 auto;
+}
+
+/* Cards like the screenshot */
+.card {
+  background: #af6238;
+  padding: 40px;
+  margin: 20px 0;
+  border-radius: 20px;
+  box-shadow: 23px 2px 32px rgba(0, 0, 0, 0.08);
+
+}
+
+/* Title */
+h1 {
+  margin-top: 0;
+  color: #f0c98e;
+  font-size: 42px;
+}
+
+h2 {
+  color: #f0c98e;
+  font-size: 32px;
+}
+
+/* Profile picture */
+.avatar {
+  width: 200px;
+  border-radius: 20%;
+  margin: 35px;
+}
+
+/* Text */
+p {
+  color: #fef5a9;
+  font-size: 18px;
+  line-height: 1.6;
+  width: 500px;
+  margin: 0 auto 25px auto;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  background-color: #af6238;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.5s ease;
+}
+
+.btn:hover {
+  background-color:#f0c98e;
+  transform: scale(1.2)
+}
+
+/* Social icons */
+.socials {
+  list-style: none;
+  padding: 0;
+  margin: 0 10px;
+  font-size: 40px;
+}
+
+.socials li{
+  display:inline-block;
+  margin: 20 10px
+}
+
+.socials a {
+    color: white;
+    text-decoration: none;
+    word-spacing: 50px;
+
+}
+
+.socials i {
+   transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.socials i:hover {
+   color: #e1306c;
+  transform: scale(1.2);
+}
+
+
+
+
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
